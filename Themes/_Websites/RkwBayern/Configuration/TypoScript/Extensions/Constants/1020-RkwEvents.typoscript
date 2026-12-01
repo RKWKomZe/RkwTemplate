@@ -35,6 +35,9 @@ plugin.tx_rkwevents {
         // cat=plugin.tx_rkwevents; type=integer; label=Defines the parent category for the FE-filter in event listing
         parentCategoryForFilter = 144
 
+        # cat=plugin.tx_rkwevents; type=boolean; label=Register show tax fields (VAT ID and Leitweg-ID)
+        showTaxFields = 1
+
         list {
 
             filter {
@@ -54,7 +57,7 @@ plugin.tx_rkwevents {
         mandatoryFields {
 
             // cat=plugin.tx_rkwevents; type=string; label=Mandatory fields for registration of main person. Comma separated lists with property names (e.g. salutation, firstName, lastName, address, zip, city, email)
-            eventReservationMainPerson = salutation, firstName, lastName, email, address, zip, city, company
+            eventReservationMainPerson = salutation, firstName, lastName, email, address, zip, city, company, vatId
 
         }
 
